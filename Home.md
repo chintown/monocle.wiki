@@ -1,3 +1,5 @@
+##FAQ
+
 ### 1. How the snapshot works?
 
 It relies javascript to iterate the DOM elements of the page, and draws them on a html canvas.
