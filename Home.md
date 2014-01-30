@@ -24,3 +24,7 @@ To take a snapshot of whole page, we need to
  2. stitch them together like a [panorama](https://en.wikipedia.org/wiki/Panorama)
 
 So, the extension scrolls the webpage just like it moves the camera.
+
+
+
+[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/chintown/monocle/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
