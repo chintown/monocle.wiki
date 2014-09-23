@@ -25,6 +25,18 @@ To take a snapshot of whole page, we need to
 
 So, the extension scrolls the webpage just like it moves the camera.
 
+### 5. Why the snapshot does not fit to the height of window?
+### 6. Why the snapshot is overflowed from the height of window?
 
+There are two way to implement mini-map:
+
+ 1. Make fixed-height snapshot. 
+    * if the page is short, the width of snapshot will overflow. (We are not good at horizontal scrolling)
+    * if the page is long, the width of snapshot will become very narrow. (not good)
+ 2. Make fixed-width snapshot.
+    * if the page is short, the height of snapshot will not reach the bottom of window. (little bit ugly)
+    * if the page is long, the height of snapshot will overflow from the window viewport. (We can scroll to reveal them)
+
+I choose the second way to implement it. Also makes it consists with SublimeText's minimap.
 
 [![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/chintown/monocle/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
