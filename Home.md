@@ -47,4 +47,8 @@ There are two way to implement mini-map:
 
 I choose the second way to implement it. Also makes it consists with SublimeText's minimap.
 
+### 6. Why the snapshot floats on top of the page rather than has it's own space by shifting the page content.
+
+Currently, I don't have good technical solution for shifting the page content and keeping the layout without being broken. I've tried to apply `margin right` on `html`, but `fixed` dom elements are relative to the viewport rather than `html` and they will not follow the change I made.
+
 [![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/chintown/monocle/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
