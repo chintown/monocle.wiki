@@ -1,5 +1,11 @@
 ##FAQ
 
+### 0. Can I use other keyboard shortcuts?
+
+Yes. To change keyboard shortcuts, please go to Chrome Setting page.
+- Settings > More Tools > Extensions > _(open sidebar by clicking the icon at upper-left corner)_ > Keyboard shortcuts
+- Or visit [chrome://extensions/shortcuts](chrome://extensions/shortcuts)
+
 ### 1. How the snapshot works?
 
 It relies javascript to iterate the DOM elements of the page, and draws them on a html canvas.
@@ -50,5 +56,3 @@ I choose the second way to implement it. Also makes it consists with SublimeText
 ### 6. Why the snapshot floats on top of the page rather than has it's own space by shifting the page content.
 
 Currently, I don't have good technical solution for shifting the page content and keeping the layout without being broken. I've tried to apply `margin right` on `html`, but `fixed` dom elements are relative to the viewport rather than `html` and they will not follow the change I made.
-
-[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/chintown/monocle/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
