@@ -56,3 +56,9 @@ I choose the second way to implement it. Also makes it consists with SublimeText
 ### 6. Why the snapshot floats on top of the page rather than has it's own space by shifting the page content.
 
 Currently, I don't have good technical solution for shifting the page content and keeping the layout without being broken. I've tried to apply `margin right` on `html`, but `fixed` dom elements are relative to the viewport rather than `html` and they will not follow the change I made.
+
+### 7. Why the snapshot doesn't refresh when page content changes (e.g. page with infinite loading)
+
+The short answer is — there is some limitation from the tool. It's good for article-based static webpage. But it's not a good fit for pages with dynamic content.
+
+Webpages could be dynamically changed in various ways. It's nearly impossible to keep eyes on all the changes. Or the cost is prohibitively high which eventually impairs your browsing experience. It's a trade-off I chose to not support dynamic content.
