@@ -41,7 +41,7 @@ There are two way to implement mini-map:
     
     |  |  |
     | ---------- | --------- |
-    | ![fixed-height snapshot of short page](https://raw.githubusercontent.com/chintown/monocle/master/imgs/fhsp.png) | ![fixed-height snapshot of long page] (https://raw.githubusercontent.com/chintown/monocle/master/imgs/fhlp.png) |
+    | ![fixed-height snapshot of short page](https://raw.githubusercontent.com/chintown/monocle/master/imgs/fhsp.png) | ![fixed-height snapshot of long page](https://raw.githubusercontent.com/chintown/monocle/master/imgs/fhlp.png) |
     
  2. Make fixed-width snapshot.
     * if the page is short, the height of snapshot will not reach the bottom of window. (little bit ugly)
@@ -49,7 +49,7 @@ There are two way to implement mini-map:
 
     |  |  |
     | ---------- | --------- |
-    | ![fixed-width snapshot of short page](https://raw.githubusercontent.com/chintown/monocle/master/imgs/fwsp.png) | ![fixed-width snapshot of long page] (https://raw.githubusercontent.com/chintown/monocle/master/imgs/fwlp.png) |
+    | ![fixed-width snapshot of short page](https://raw.githubusercontent.com/chintown/monocle/master/imgs/fwsp.png) | ![fixed-width snapshot of long page](https://raw.githubusercontent.com/chintown/monocle/master/imgs/fwlp.png) |
 
 I choose the second way to implement it. Also makes it consists with SublimeText's minimap.
 
